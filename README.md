@@ -1,3 +1,20 @@
+# 红色精神旋转演示
+
+用团徽飞入、金色浮雕标题和旋转扇面串联团日活动内容。可以在线观看放映视频、逐页浏览或下载 PPTX。
+
+[打开在线演示](https://johnhuasheng.github.io/red-spirit-ppt/) · [手机与电脑浏览](https://johnhuasheng.github.io/project-gallery/red-spirit-ppt/) · [作品目录](https://johnhuasheng.github.io/project-gallery/)
+
+## 从这里开始
+
+- [逐页画面](https://github.com/johnhuasheng/red-spirit-ppt/tree/main/site/slides)
+- [演示文稿](https://github.com/johnhuasheng/red-spirit-ppt/blob/main/%E5%9B%A2%E6%97%A5%E6%B4%BB%E5%8A%A8_%E7%BA%A2%E8%89%B2%E7%B2%BE%E7%A5%9E.pptx)
+
+[MIT 许可](./LICENSE) · MIT 仅适用于 johnhuasheng 有权许可的原创程序代码。第三方代码、教程与示例、课程文档、数据、模型、硬件设计、字体和影音图片均保留各自权利及原许可。
+
+---
+
+## 原项目文档
+
 # 团日活动 · 红色精神旋转 PPT
 
 一份可直接放映的红色主题团日活动 PowerPoint：开场金光组装封面、团徽 3D 飞入、旋转扇面平滑切换、金色浮雕标题、动态循环结尾。
